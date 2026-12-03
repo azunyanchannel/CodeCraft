@@ -1,0 +1,19 @@
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Local dependencies and caches
+node_modules/
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Generated output
+dist/
+build/
+coverage/
+*.log
+
+# macOS metadata
+.DS_Store
